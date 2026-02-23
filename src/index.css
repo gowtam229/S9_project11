@@ -1,0 +1,111 @@
+/* ===== DARK GREEN + SKY BLUE BACKGROUND ===== */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#020617,#022c22,#0c4a6e,#020617);
+  background-size: 400% 400%;
+  animation: bgFlow 10s ease infinite;
+}
+
+@keyframes bgFlow {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* ===== GLASS CARD ===== */
+.container {
+  width: 360px;
+  padding: 30px 26px;
+  border-radius: 16px;
+  background: rgba(15,23,42,0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(34,197,94,0.25);
+  box-shadow: 0 0 25px rgba(14,165,233,0.25);
+  text-align: center;
+  transition: 0.4s;
+}
+
+.container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 35px rgba(34,197,94,0.5);
+}
+
+/* ===== TITLE ===== */
+.container h2 {
+  color: #e2e8f0;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #e2e8f0;
+  font-size: 14px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+input:focus {
+  background: #ffffff;
+  box-shadow: 0 0 12px #22c55e, 0 0 8px #0ea5e9;
+  transform: scale(1.02);
+}
+
+/* ===== BUTTON GROUP ===== */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 14px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* GREEN SUBMIT BUTTON */
+button[type="submit"] {
+  background: linear-gradient(45deg,#22c55e,#16a34a);
+  color: white;
+  box-shadow: 0 0 10px rgba(34,197,94,0.7);
+}
+
+button[type="submit"]:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 18px rgba(34,197,94,1);
+}
+
+/* SKY BLUE RESET BUTTON */
+button[type="reset"] {
+  background: linear-gradient(45deg,#0ea5e9,#38bdf8);
+  color: white;
+  box-shadow: 0 0 10px rgba(14,165,233,0.7);
+}
+
+button[type="reset"]:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 18px rgba(56,189,248,1);
+}
+
+/* RESULT TEXT */
+.result {
+  margin-top: 18px;
+  color: #a5f3fc;
+}
